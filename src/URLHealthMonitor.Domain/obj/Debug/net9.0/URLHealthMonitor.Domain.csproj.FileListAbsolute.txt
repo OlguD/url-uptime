@@ -1,0 +1,11 @@
+/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Domain/bin/Debug/net9.0/URLHealthMonitor.Domain.deps.json
+/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Domain/bin/Debug/net9.0/URLHealthMonitor.Domain.dll
+/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Domain/bin/Debug/net9.0/URLHealthMonitor.Domain.pdb
+/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Domain/obj/Debug/net9.0/URLHealthMonitor.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Domain/obj/Debug/net9.0/URLHealthMonitor.Domain.AssemblyInfoInputs.cache
+/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Domain/obj/Debug/net9.0/URLHealthMonitor.Domain.AssemblyInfo.cs
+/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Domain/obj/Debug/net9.0/URLHealthMonitor.Domain.csproj.CoreCompileInputs.cache
+/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Domain/obj/Debug/net9.0/URLHealthMonitor.Domain.dll
+/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Domain/obj/Debug/net9.0/refint/URLHealthMonitor.Domain.dll
+/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Domain/obj/Debug/net9.0/URLHealthMonitor.Domain.pdb
+/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Domain/obj/Debug/net9.0/ref/URLHealthMonitor.Domain.dll

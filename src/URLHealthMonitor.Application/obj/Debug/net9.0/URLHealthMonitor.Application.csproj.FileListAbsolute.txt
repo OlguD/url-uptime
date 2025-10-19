@@ -1,0 +1,15 @@
+/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Application/bin/Debug/net9.0/URLHealthMonitor.Application.deps.json
+/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Application/bin/Debug/net9.0/URLHealthMonitor.Application.dll
+/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Application/bin/Debug/net9.0/URLHealthMonitor.Application.pdb
+/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Application/bin/Debug/net9.0/URLHealthMonitor.Domain.dll
+/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Application/bin/Debug/net9.0/URLHealthMonitor.Domain.pdb
+/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Application/obj/Debug/net9.0/URLHealthMonitor.Application.csproj.AssemblyReference.cache
+/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Application/obj/Debug/net9.0/URLHealthMonitor.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Application/obj/Debug/net9.0/URLHealthMonitor.Application.AssemblyInfoInputs.cache
+/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Application/obj/Debug/net9.0/URLHealthMonitor.Application.AssemblyInfo.cs
+/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Application/obj/Debug/net9.0/URLHealthMonitor.Application.csproj.CoreCompileInputs.cache
+/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Application/obj/Debug/net9.0/URLHealt.3A011D3A.Up2Date
+/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Application/obj/Debug/net9.0/URLHealthMonitor.Application.dll
+/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Application/obj/Debug/net9.0/refint/URLHealthMonitor.Application.dll
+/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Application/obj/Debug/net9.0/URLHealthMonitor.Application.pdb
+/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Application/obj/Debug/net9.0/ref/URLHealthMonitor.Application.dll

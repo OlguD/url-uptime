@@ -1,0 +1,323 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.API/URLHealthMonitor.API.csproj": {}
+  },
+  "projects": {
+    "/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.API/URLHealthMonitor.API.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.API/URLHealthMonitor.API.csproj",
+        "projectName": "URLHealthMonitor.API",
+        "projectPath": "/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.API/URLHealthMonitor.API.csproj",
+        "packagesPath": "/Users/olgudegirmenci/.nuget/packages/",
+        "outputPath": "/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.API/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/olgudegirmenci/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Application/URLHealthMonitor.Application.csproj": {
+                "projectPath": "/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Application/URLHealthMonitor.Application.csproj"
+              },
+              "/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Domain/URLHealthMonitor.Domain.csproj": {
+                "projectPath": "/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Domain/URLHealthMonitor.Domain.csproj"
+              },
+              "/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Infrastructure/URLHealthMonitor.Infrastructure.csproj": {
+                "projectPath": "/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Infrastructure/URLHealthMonitor.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.Sqlite": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[9.0.6, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Application/URLHealthMonitor.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Application/URLHealthMonitor.Application.csproj",
+        "projectName": "URLHealthMonitor.Application",
+        "projectPath": "/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Application/URLHealthMonitor.Application.csproj",
+        "packagesPath": "/Users/olgudegirmenci/.nuget/packages/",
+        "outputPath": "/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Application/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/olgudegirmenci/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Domain/URLHealthMonitor.Domain.csproj": {
+                "projectPath": "/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Domain/URLHealthMonitor.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.Extensions.Logging": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Domain/URLHealthMonitor.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Domain/URLHealthMonitor.Domain.csproj",
+        "projectName": "URLHealthMonitor.Domain",
+        "projectPath": "/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Domain/URLHealthMonitor.Domain.csproj",
+        "packagesPath": "/Users/olgudegirmenci/.nuget/packages/",
+        "outputPath": "/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Domain/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/olgudegirmenci/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Infrastructure/URLHealthMonitor.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Infrastructure/URLHealthMonitor.Infrastructure.csproj",
+        "projectName": "URLHealthMonitor.Infrastructure",
+        "projectPath": "/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Infrastructure/URLHealthMonitor.Infrastructure.csproj",
+        "packagesPath": "/Users/olgudegirmenci/.nuget/packages/",
+        "outputPath": "/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Infrastructure/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/olgudegirmenci/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Application/URLHealthMonitor.Application.csproj": {
+                "projectPath": "/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Application/URLHealthMonitor.Application.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "MailKit": {
+              "target": "Package",
+              "version": "[4.14.1, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.Sqlite": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.Extensions.Http": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "MimeKit": {
+              "target": "Package",
+              "version": "[4.14.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

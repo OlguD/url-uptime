@@ -1,0 +1,6 @@
+@URLHealthMonitor_HostAddress = http://localhost:5235
+
+GET {{URLHealthMonitor_HostAddress}}
+Accept: application/json
+
+###

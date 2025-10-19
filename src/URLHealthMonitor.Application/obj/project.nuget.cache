@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "VXqBDek7yx4=",
+  "success": true,
+  "projectFilePath": "/Users/olgudegirmenci/Desktop/URLHealthMonitor/src/URLHealthMonitor.Application/URLHealthMonitor.Application.csproj",
+  "expectedPackageFiles": [
+    "/Users/olgudegirmenci/.nuget/packages/microsoft.extensions.dependencyinjection/9.0.10/microsoft.extensions.dependencyinjection.9.0.10.nupkg.sha512",
+    "/Users/olgudegirmenci/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/9.0.10/microsoft.extensions.dependencyinjection.abstractions.9.0.10.nupkg.sha512",
+    "/Users/olgudegirmenci/.nuget/packages/microsoft.extensions.logging/9.0.10/microsoft.extensions.logging.9.0.10.nupkg.sha512",
+    "/Users/olgudegirmenci/.nuget/packages/microsoft.extensions.logging.abstractions/9.0.10/microsoft.extensions.logging.abstractions.9.0.10.nupkg.sha512",
+    "/Users/olgudegirmenci/.nuget/packages/microsoft.extensions.options/9.0.10/microsoft.extensions.options.9.0.10.nupkg.sha512",
+    "/Users/olgudegirmenci/.nuget/packages/microsoft.extensions.primitives/9.0.10/microsoft.extensions.primitives.9.0.10.nupkg.sha512"
+  ],
+  "logs": []
+}
